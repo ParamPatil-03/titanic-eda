@@ -1,37 +1,30 @@
-# Titanic Exploratory Data Analysis
+# Titanic Survival Prediction
 
-A beginner machine learning task: exploring the Titanic passenger dataset with Python.
+An introductory machine learning project in three stages.
 
-## What it does
-- Loads the dataset with pandas
-- Shows its shape, column types, missing values and basic statistics
-- Plots four charts with seaborn and matplotlib
+## Notebooks
+| Notebook | What it does |
+|---|---|
+| `titanic_eda.ipynb` | Explores the data with statistics and charts |
+| `titanic_preprocessing.ipynb` | Handles missing values, encodes, scales and splits |
+| `titanic_models.ipynb` | Trains and compares two models |
 
-## Dataset
-[Titanic CSV](https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv): 891 rows and 12 columns.
+## Results (test set)
+| Metric | Logistic Regression | Random Forest |
+|---|---|---|
+| Accuracy | 0.799 | 0.799 |
+| Precision | 0.780 | 0.851 |
+| Recall | 0.667 | 0.580 |
+| F1 score | 0.719 | 0.690 |
+| ROC-AUC | 0.839 | 0.830 |
 
-## Charts
-1. Histogram of passenger ages
-2. Survival rate by sex
-3. Fare by passenger class (outliers hidden)
-4. Correlation heatmap
-
-## Key findings
-- About 74% of women survived, compared with 19% of men.
-- First class passengers paid much higher fares.
-- Passenger class and fare are related to survival.
-- Cabin and Age have many missing values.
+Logistic Regression was chosen for its better recall and simplicity. The difference is small.
 
 ## How to run
-Open `titanic_eda.ipynb` in Google Colab and select **Runtime → Run all**.
-## Task 2: Preprocessing
-Notebook: `titanic_preprocessing.ipynb`
-- Handles missing values, encodes text columns and scales numbers
-- Splits the data 80/20 into training and test sets
-- Selects five key features: Sex, Pclass, Age, Fare and FamilySize
+Open a notebook in Google Colab and select **Runtime → Run all**.
 
 ## Tools
-Python, pandas, matplotlib, seaborn, Google Colab
+Python, pandas, scikit-learn, matplotlib, seaborn
 
 ## Author
 [Param Patil](https://github.com/ParamPatil-03)
