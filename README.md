@@ -20,6 +20,16 @@ An introductory machine learning project in three stages.
 
 Logistic Regression was chosen for its better recall and simplicity. The difference is small.
 
+## Model tuning
+Notebook: `titanic_tuning.ipynb`
+
+| Version | Test accuracy | F1 score |
+|---|---|---|
+| Baseline | 0.799 | 0.719 |
+| GridSearchCV only | 0.788 | 0.698 |
+| Title feature only | 0.832 | 0.776 |
+| Both (final) | 0.838 | 0.782 |
+
 ## How to run
 Open a notebook in Google Colab and select **Runtime → Run all**.
 
