@@ -24,6 +24,11 @@ A beginner machine learning task: exploring the Titanic passenger dataset with P
 
 ## How to run
 Open `titanic_eda.ipynb` in Google Colab and select **Runtime → Run all**.
+## Task 2: Preprocessing
+Notebook: `titanic_preprocessing.ipynb`
+- Handles missing values, encodes text columns and scales numbers
+- Splits the data 80/20 into training and test sets
+- Selects five key features: Sex, Pclass, Age, Fare and FamilySize
 
 ## Tools
 Python, pandas, matplotlib, seaborn, Google Colab
